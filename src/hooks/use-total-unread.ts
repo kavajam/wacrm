@@ -45,7 +45,10 @@ export function useTotalUnread(): number {
     })();
 
     const channel = supabase
-      .channel("total-unread-realtime")
+      // Unique per hook instance: the sidebar and the mobile tab bar both
+      // use this hook, and two subscribers on one channel name crash
+      // ("cannot add postgres_changes callbacks ... after subscribe()").
+      .channel(`total-unread-realtime:${Math.random().toString(36).slice(2)}`)
       .on(
         "postgres_changes",
         { event: "*", schema: "public", table: "conversations" },
