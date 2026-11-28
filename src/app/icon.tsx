@@ -22,21 +22,16 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#7c3aed", // primary (Hostinger-aligned purple)
-          borderRadius: 6,
+          background: "#111111", // Kavajam Black
+          borderRadius: 7,
         }}
       >
-        <svg
-          width="20"
-          height="20"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="#ffffff"
-          strokeWidth="2.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        >
-          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        {/* Kavajam K mark (see components/layout/kavajam-mark.tsx). */}
+        <svg width="24" height="24" viewBox="0 0 100 100">
+          <rect x="8" y="6" width="32" height="88" rx="16" fill="#ffffff" />
+          <circle cx="24" cy="23" r="6.5" fill="#111111" />
+          <line x1="81" y1="23" x2="52" y2="55" stroke="#ffffff" strokeWidth="15" strokeLinecap="round" />
+          <line x1="58" y1="62" x2="83" y2="88" stroke="#ffffff" strokeWidth="15" strokeLinecap="round" />
         </svg>
       </div>
     ),
