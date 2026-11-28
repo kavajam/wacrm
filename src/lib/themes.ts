@@ -14,6 +14,7 @@
  */
 
 export const THEME_IDS = [
+  "kavajam",
   "violet",
   "emerald",
   "cobalt",
@@ -23,9 +24,11 @@ export const THEME_IDS = [
 
 export type ThemeId = (typeof THEME_IDS)[number];
 
-export const DEFAULT_THEME: ThemeId = "violet";
+export const DEFAULT_THEME: ThemeId = "kavajam";
 
-export const STORAGE_KEY = "wacrm.theme";
+// Kavajam keys: a fresh key so earlier picks (violet/dark) do not
+// override the Kavajam defaults after the rebrand.
+export const STORAGE_KEY = "kavajam.theme";
 
 /**
  * MODE — the light/dark dimension, orthogonal to the accent theme.
@@ -43,9 +46,9 @@ export const MODES = ["light", "dark"] as const;
 
 export type Mode = (typeof MODES)[number];
 
-export const DEFAULT_MODE: Mode = "dark";
+export const DEFAULT_MODE: Mode = "light";
 
-export const MODE_STORAGE_KEY = "wacrm.mode";
+export const MODE_STORAGE_KEY = "kavajam.mode";
 
 export function isMode(value: unknown): value is Mode {
   return (
@@ -67,6 +70,12 @@ export interface ThemeMeta {
 }
 
 export const THEMES: ReadonlyArray<ThemeMeta> = [
+  {
+    id: "kavajam",
+    name: "Kavajam",
+    tagline: "Kavajam Black, Stone and Banana Leaf, from the brand guidelines.",
+    swatch: "#111111",
+  },
   {
     id: "violet",
     name: "Violet",
