@@ -92,74 +92,118 @@
 
 :root,
 html[data-mode="dark"] {
-  --background: oklch(0.13 0.01 260);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.18 0.01 260);
-  --card-2: oklch(0.205 0.01 260);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.18 0.01 260);
-  --popover-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.22 0.01 260);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.22 0.01 260);
-  --muted-foreground: oklch(0.65 0.01 260);
-  --accent: oklch(0.22 0.01 260);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.28 0.01 260);
-  --input: oklch(0.28 0.01 260);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.16 0.01 260);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.22 0.01 260);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.28 0.01 260);
-  --status-good: #0ca30c;
-  --status-warning: #fab219;
-  --status-serious: #ec835a;
-  --status-critical: #e05252;
+  /* Kavajam night mode — built on Kavajam Black (#111111). */
+  --background: #0d0d0d;
+  --foreground: #f3f1ec;
+  --card: #161615;
+  --card-2: #1c1c1b;
+  --card-foreground: #f3f1ec;
+  --popover: #1a1a19;
+  --popover-foreground: #f3f1ec;
+  --secondary: #222221;
+  --secondary-foreground: #f3f1ec;
+  --muted: #1f1f1e;
+  --muted-foreground: #9a9893;
+  --accent: #232322;
+  --accent-foreground: #f3f1ec;
+  --destructive: #e0553a;
+  --border: #2b2b29;
+  --input: #2b2b29;
+  --chart-2: #9a9893;
+  --chart-3: #6b6964;
+  --chart-4: #4a4946;
+  --chart-5: #2f2f2d;
+  --radius: 0.75rem;
+  --sidebar: #080808;
+  --sidebar-foreground: #f3f1ec;
+  --sidebar-accent: #1c1c1b;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #232322;
+  --status-good: #3fae8c;
+  --status-warning: #e0a63a;
+  --status-serious: #e07a52;
+  --status-critical: #e0553a;
 }
 
 html[data-mode="light"] {
-  --background: oklch(0.99 0.002 260);
-  --foreground: oklch(0.21 0.01 260);
-  --card: oklch(1 0 0);
-  --card-2: oklch(0.985 0.002 260);
-  --card-foreground: oklch(0.21 0.01 260);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.21 0.01 260);
-  --secondary: oklch(0.967 0.003 260);
-  --secondary-foreground: oklch(0.25 0.01 260);
-  --muted: oklch(0.967 0.003 260);
-  --muted-foreground: oklch(0.52 0.015 260);
-  --accent: oklch(0.96 0.004 260);
-  --accent-foreground: oklch(0.25 0.01 260);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0.004 260);
-  --input: oklch(0.922 0.004 260);
-  --chart-2: oklch(0.6 0.1 260);
-  --chart-3: oklch(0.7 0.06 260);
-  --chart-4: oklch(0.8 0.04 260);
-  --chart-5: oklch(0.87 0.03 260);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0.002 260);
-  --sidebar-foreground: oklch(0.21 0.01 260);
-  --sidebar-accent: oklch(0.96 0.004 260);
-  --sidebar-accent-foreground: oklch(0.25 0.01 260);
-  --sidebar-border: oklch(0.922 0.004 260);
-  --status-good: #0b7f0b;
+  /* Kavajam day mode — Stone surfaces, Kavajam Black text. */
+  --background: #f7f6f2;
+  --foreground: #111111;
+  --card: #ffffff;
+  --card-2: #fbfaf7;
+  --card-foreground: #111111;
+  --popover: #ffffff;
+  --popover-foreground: #111111;
+  --secondary: #f3f1ec;
+  --secondary-foreground: #111111;
+  --muted: #f3f1ec;
+  --muted-foreground: #6b6964;
+  --accent: #efece5;
+  --accent-foreground: #111111;
+  --destructive: #c7381a;
+  --border: #e2ded4;
+  --input: #e2ded4;
+  --chart-2: #111111;
+  --chart-3: #6b6964;
+  --chart-4: #b5b1a8;
+  --chart-5: #e2ded4;
+  --radius: 0.75rem;
+  --sidebar: #111111;
+  --sidebar-foreground: #f3f1ec;
+  --sidebar-accent: #1f1f1e;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #2a2a29;
+  --status-good: #0e5e4a;
   --status-warning: #946100;
   --status-serious: #c2532a;
-  --status-critical: #c43232;
+  --status-critical: #c7381a;
 }
 
 /* ---- ACCENT: primary color ---- */
 
+/* Kavajam — black buttons in day mode, stone buttons at night;
+ * Banana Leaf for charts and highlights, as in the brand guidelines. */
 :root,
+html[data-theme="kavajam"] {
+  --primary: #f3f1ec;
+  --primary-foreground: #111111;
+  --primary-hover: #ffffff;
+  --primary-soft: rgb(14 94 74 / 0.22);
+  --primary-soft-2: rgb(14 94 74 / 0.34);
+  --ring: #3fae8c;
+  --chart-1: #3fae8c;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-ring: #3fae8c;
+}
+
+html[data-theme="kavajam"][data-mode="light"] {
+  --primary: #111111;
+  --primary-foreground: #ffffff;
+  --primary-hover: #2a2a29;
+  --primary-soft: rgb(14 94 74 / 0.1);
+  --primary-soft-2: rgb(14 94 74 / 0.18);
+  --ring: #0e5e4a;
+  --chart-1: #0e5e4a;
+}
+
+/* The sidebar is Kavajam Black in both modes: re-scope the neutral
+ * tokens inside it so every child component reads light-on-black. */
+.kv-sidebar {
+  --card: var(--sidebar);
+  --foreground: var(--sidebar-foreground);
+  --muted: var(--sidebar-accent);
+  --muted-foreground: #a8a6a0;
+  --border: var(--sidebar-border);
+  --primary: var(--sidebar-primary);
+  --primary-foreground: var(--sidebar-primary-foreground);
+  --popover: #1a1a19;
+  --popover-foreground: #f3f1ec;
+  --accent: var(--sidebar-accent);
+  --accent-foreground: #ffffff;
+  color: var(--sidebar-foreground);
+}
+
 html[data-theme="violet"] {
   --primary: oklch(0.526 0.247 293);
   --primary-foreground: oklch(0.985 0 0);
