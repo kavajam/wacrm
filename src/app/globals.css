@@ -159,6 +159,26 @@ html[data-mode="light"] {
   --status-critical: #c7381a;
 }
 
+/* ---- Mobile shell: bottom tab bar + full-screen chat ----
+ * MobileTabBar sets data-tabbar / data-chatopen on <html>. Below lg the
+ * tab bar takes 3.5rem at the bottom, and an open chat hides the page
+ * header so the conversation fills the phone screen. */
+:root {
+  --header-h: 3.5rem;
+  --tabbar-h: 0px;
+}
+@media (max-width: 1023.98px) {
+  html[data-tabbar="on"] {
+    --tabbar-h: calc(3.5rem + env(safe-area-inset-bottom));
+  }
+  html[data-chatopen="on"] {
+    --header-h: 0px;
+  }
+  html[data-chatopen="on"] .kv-header {
+    display: none;
+  }
+}
+
 /* ---- ACCENT: primary color ---- */
 
 /* Kavajam — black buttons in day mode, stone buttons at night;
